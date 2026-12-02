@@ -12,6 +12,7 @@ Open_seminar/
 │   └── test.csv             # 予測用データ（418行）
 ├── spaceship-titanic/       # 演習用（Spaceship Titanic）
 │   ├── spaceship_titanic.ipynb  # 演習用ノートブック（穴埋め形式）
+│   ├── spaceship_titanic_answer.ipynb  # 解説版（解答例）
 │   ├── train.csv            # 学習データ（8,693行・Transportedあり）
 │   ├── test.csv             # 予測用データ（4,277行）
 │   └── sample_submission.csv
@@ -27,6 +28,10 @@ Open_seminar/
 ## 演習用ノートブック（Spaceship Titanic）
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/rikumi2222/Open_seminar/blob/main/spaceship-titanic/spaceship_titanic.ipynb)
+
+## 解説版（Spaceship Titanic の解答例）
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/rikumi2222/Open_seminar/blob/main/spaceship-titanic/spaceship_titanic_answer.ipynb)
 
 
 
